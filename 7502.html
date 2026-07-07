@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Me Arriendan - Tu Próximo Apartamento en Suba</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            -webkit-tap-highlight-color: transparent; /* Mejora visual en toques móviles */
+        }
+        .hero-pattern {
+            background-color: #1e293b;
+            background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23334155' fill-opacity='0.4'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+        }
+        /* Ocultar barra de desplazamiento en el carrusel para un look más limpio */
+        .hide-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .hide-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#0ea5e9', // Azul para detalles decorativos
+                        action: '#10b981',  // Verde Esmeralda para Call to Actions
+                        actionHover: '#059669',
+                        secondary: '#f1f5f9',
+                        dark: '#0f172a'
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-gray-50 text-gray-800 antialiased overflow-x-hidden">
+
+    <header class="fixed w-full bg-white/95 backdrop-blur-md shadow-sm z-40">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <div class="flex items-center gap-2">
+                <i class="fa-solid fa-house-chimney-user text-action text-2xl"></i>
+                <span class="font-bold text-xl tracking-tight text-gray-900">Me <span class="text-action">Arriendan</span></span>
+            </div>
+            <nav class="hidden md:flex gap-8 font-medium">
+                <a href="#inicio" class="text-gray-600 hover:text-action transition-colors">Inicio</a>
+                <a href="#detalles" class="text-gray-600 hover:text-action transition-colors">Sobre mí</a>
+                <a href="#galeria" class="text-gray-600 hover:text-action transition-colors">Mis Fotos</a>
+                <a href="#ubicacion" class="text-gray-600 hover:text-action transition-colors">Mi Ubicación</a>
+            </nav>
+            <a href="#contacto" class="bg-action text-white px-5 md:px-6 py-2.5 rounded-full font-bold hover:bg-actionHover transition-all shadow-md hover:shadow-lg transform hover:-translate-y-0.5 text-sm md:text-base flex items-center gap-2">
+                <i class="fa-brands fa-whatsapp text-lg"></i> ¡Contáctame!
+            </a>
+        </div>
+    </header>
+
+    <section id="inicio" class="pt-28 pb-16 lg:pt-36 lg:pb-24 overflow-hidden relative">
+        <div class="absolute inset-0 hero-pattern opacity-10"></div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 flex flex-col lg:flex-row items-center gap-10">
+            
+            <div class="w-full lg:w-1/2 space-y-6 text-center lg:text-left">
+                <!-- Etiqueta verde resaltada -->
+                <div class="inline-flex items-center gap-2 bg-green-100 text-green-800 border border-green-200 px-4 py-1.5 rounded-full text-sm font-bold tracking-wide shadow-sm animate-pulse">
+                    <span class="w-2 h-2 rounded-full bg-green-500"></span> ¡Estoy disponible para arriendo!
+                </div>
+                
+                <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold leading-tight text-gray-900">
+                    ¡Hola! Soy tu próximo hogar con <span class="text-action">Doble Altura</span>
+                </h1>
+                <p class="text-lg md:text-xl text-gray-600 max-w-2xl mx-auto lg:mx-0 leading-relaxed">
+                    Soy un apartamento súper acogedor y práctico. Tengo 3 habitaciones, un altillo genial y muchísima luz natural. ¡Estoy buscando nuevos dueños para compartir grandes momentos en Suba!
+                </p>
+                
+                <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-2">
+                    <div class="text-3xl font-extrabold text-dark bg-white py-2 px-6 rounded-2xl shadow-sm border border-gray-100">
+                        $2.600.000 <span class="text-sm font-normal text-gray-500 block sm:inline">/ mes (Admin. Incluida)</span>
+                    </div>
+                </div>
+                
+                <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start w-full sm:w-auto mt-4">
+                    <a href="#contacto" class="bg-action text-white px-8 py-3.5 rounded-xl font-bold hover:bg-actionHover transition-all shadow-lg text-center w-full sm:w-auto flex justify-center items-center gap-2 text-lg">
+                        <i class="fa-regular fa-calendar-check"></i> Agendar una Visita
+                    </a>
+                    <a href="#detalles" class="bg-white text-gray-800 border-2 border-gray-200 px-8 py-3.5 rounded-xl font-semibold hover:border-gray-300 hover:bg-gray-50 transition-colors shadow-sm text-center w-full sm:w-auto">
+                        Conoce mis detalles
+                    </a>
+                </div>
+            </div>
+            
+            <div class="w-full lg:w-1/2 relative mt-8 lg:mt-0">
+                <div class="absolute -inset-2 bg-action/20 rounded-3xl transform rotate-2 scale-105 filter blur-xl opacity-60"></div>
+                <div class="relative rounded-3xl overflow-hidden shadow-2xl border-4 border-white">
+                    <img src="https://live.staticflickr.com/65535/55379574922_de32def364_b.jpg" alt="Vista interior de la sala" class="w-full h-[350px] md:h-[450px] object-cover cursor-pointer hover:scale-105 transition-transform duration-700" onclick="openLightbox(this.src)" onerror="this.src='https://placehold.co/800x600/1e293b/ffffff?text=Mi+Sala'">
+                    <div class="absolute bottom-4 right-4 bg-black/60 backdrop-blur-sm text-white px-3 py-1 rounded-full text-xs font-medium flex items-center gap-1 pointer-events-none">
+                        <i class="fa-solid fa-hand-pointer"></i> Toca para ampliar
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-10 bg-white border-y border-gray-100 relative z-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-8">
+                <div class="text-center p-4 md:p-6 rounded-2xl bg-gray-50 hover:bg-green-50 transition-colors group border border-transparent hover:border-green-100">
+                    <div class="w-12 h-12 md:w-14 md:h-14 mx-auto bg-white rounded-full flex items-center justify-center text-action shadow-sm mb-3 group-hover:scale-110 transition-transform">
+                        <i class="fa-solid fa-ruler-combined text-lg md:text-xl"></i>
+                    </div>
+                    <h3 class="font-bold text-gray-900 mb-1 text-sm md:text-base">Mi Área</h3>
+                    <p class="text-gray-600 text-sm">80 m² Construidos</p>
+                </div>
+                <div class="text-center p-4 md:p-6 rounded-2xl bg-gray-50 hover:bg-green-50 transition-colors group border border-transparent hover:border-green-100">
+                    <div class="w-12 h-12 md:w-14 md:h-14 mx-auto bg-white rounded-full flex items-center justify-center text-action shadow-sm mb-3 group-hover:scale-110 transition-transform">
+                        <i class="fa-solid fa-car text-lg md:text-xl"></i>
+                    </div>
+                    <h3 class="font-bold text-gray-900 mb-1 text-sm md:text-base">Mi Parqueadero</h3>
+                    <p class="text-gray-600 text-sm">1 Cubierto</p>
+                </div>
+                <div class="text-center p-4 md:p-6 rounded-2xl bg-gray-50 hover:bg-green-50 transition-colors group border border-transparent hover:border-green-100">
+                    <div class="w-12 h-12 md:w-14 md:h-14 mx-auto bg-white rounded-full flex items-center justify-center text-action shadow-sm mb-3 group-hover:scale-110 transition-transform">
+                        <i class="fa-solid fa-building text-lg md:text-xl"></i>
+                    </div>
+                    <h3 class="font-bold text-gray-900 mb-1 text-sm md:text-base">Mi Piso</h3>
+                    <p class="text-gray-600 text-sm">Nivel 5 (Escaleras Amplias)</p>
+                </div>
+                <div class="text-center p-4 md:p-6 rounded-2xl bg-gray-50 hover:bg-green-50 transition-colors group border border-transparent hover:border-green-100">
+                    <div class="w-12 h-12 md:w-14 md:h-14 mx-auto bg-white rounded-full flex items-center justify-center text-action shadow-sm mb-3 group-hover:scale-110 transition-transform">
+                        <i class="fa-solid fa-star text-lg md:text-xl"></i>
+                    </div>
+                    <h3 class="font-bold text-gray-900 mb-1 text-sm md:text-base">Mi Estrato</h3>
+                    <p class="text-gray-600 text-sm">Estrato 5</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="detalles" class="py-16 md:py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Acerca de Mí</h2>
+                <div class="w-20 h-1.5 bg-action mx-auto rounded-full mb-6"></div>
+                <p class="text-lg text-gray-600 px-4">
+                    Déjame contarte por qué soy la mejor opción para ser tu próximo hogar.
+                </p>
+            </div>
+
+            <div class="grid lg:grid-cols-2 gap-8 items-start">
+                <div class="space-y-6">
+                    <div class="bg-white p-6 md:p-8 rounded-3xl shadow-sm border border-gray-100">
+                        <h3 class="text-2xl font-bold text-gray-900 mb-4 flex items-center gap-2">
+                            <i class="fa-solid fa-face-smile-wink text-action/60 text-3xl"></i> Mi Personalidad
+                        </h3>
+                        <p class="text-gray-600 leading-relaxed mb-6 text-base md:text-lg">
+                            Si buscas un lugar acogedor, con doble altura y práctico, ¡soy yo! Con mis 3 habitaciones y 2 baños, combino comodidad y funcionalidad en una gran ubicación. Estoy situado en un quinto piso y ofrezco comodidades que me hacen la mejor oportunidad del sector (¡y mi precio incluye administración!).
+                        </p>
+                        <ul class="space-y-4 mb-6">
+                            <li class="flex items-start gap-4 bg-gray-50 p-4 rounded-xl">
+                                <div class="w-8 h-8 rounded-full bg-green-100 text-action flex items-center justify-center flex-shrink-0 mt-0.5">
+                                    <i class="fa-solid fa-boxes-stacked text-sm"></i>
+                                </div>
+                                <div>
+                                    <strong class="text-gray-900 block mb-1">Tengo Altillo y Bodega:</strong>
+                                    <span class="text-gray-600 text-sm">Aprovéchalos para almacenar tus pertenencias de manera organizada. Conmigo, ¡adiós al desorden!</span>
+                                </div>
+                            </li>
+                            <li class="flex items-start gap-4 bg-gray-50 p-4 rounded-xl">
+                                <div class="w-8 h-8 rounded-full bg-green-100 text-action flex items-center justify-center flex-shrink-0 mt-0.5">
+                                    <i class="fa-solid fa-car-tunnel text-sm"></i>
+                                </div>
+                                <div>
+                                    <strong class="text-gray-900 block mb-1">Cuidaré tu carro:</strong>
+                                    <span class="text-gray-600 text-sm">Disfruta de la tranquilidad de mi parqueadero cubierto. Tu vehículo estará siempre protegido.</span>
+                                </div>
+                            </li>
+                            <li class="flex items-start gap-4 bg-gray-50 p-4 rounded-xl">
+                                <div class="w-8 h-8 rounded-full bg-green-100 text-action flex items-center justify-center flex-shrink-0 mt-0.5">
+                                    <i class="fa-solid fa-shield-halved text-sm"></i>
+                                </div>
+                                <div>
+                                    <strong class="text-gray-900 block mb-1">Te ofrezco Seguridad:</strong>
+                                    <span class="text-gray-600 text-sm">Además de vigilancia privada, mi puerta de entrada cuenta con llaves de seguridad, brindándote la paz mental que necesitas.</span>
+                                </div>
+                            </li>
+                        </ul>
+                        
+                        <div class="bg-blue-50 border border-blue-100 p-5 rounded-xl text-blue-900">
+                            <h4 class="font-bold flex items-center gap-2 mb-2">
+                                <i class="fa-solid fa-person-walking text-blue-600"></i> Tu salud y tranquilidad
+                            </h4>
+                            <p class="text-sm leading-relaxed">
+                                Aunque me encuentro en un quinto piso <strong>sin ascensor</strong>, esto representa una oportunidad perfecta para mantenerte activo y disfrutar de vistas impresionantes. Mi falta de ascensor también contribuye a un ambiente más tranquilo y privado, ideal para relajarte después de un largo día. Además, mis escaleras son amplias y cómodas, facilitando tu acceso diario.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 h-full">
+                    <div class="bg-white p-6 rounded-3xl shadow-sm border border-gray-100">
+                        <h4 class="font-bold text-gray-900 mb-4 border-b pb-2 flex items-center gap-2">
+                            <i class="fa-solid fa-couch text-action"></i> Mis Interiores
+                        </h4>
+                        <ul class="space-y-3 text-sm text-gray-600">
+                            <li class="flex items-center gap-3"><i class="fa-solid fa-check text-green-500"></i> 3 Habitaciones y 2 Baños</li>
+                            <li class="flex items-center gap-3"><i class="fa-solid fa-check text-green-500"></i> Cocina Integral con gas</li>
+                            <li class="flex items-center gap-3"><i class="fa-solid fa-check text-green-500"></i> Calentador a gas</li>
+                            <li class="flex items-center gap-3"><i class="fa-solid fa-check text-green-500"></i> Instalación de lavadora/secadora</li>
+                            <li class="flex items-center gap-3"><i class="fa-solid fa-check text-green-500"></i> Depósito privado (Bodega)</li>
+                            <li class="flex items-center gap-3"><i class="fa-solid fa-check text-green-500"></i> Altillo espectacular</li>
+                            <li class="flex items-center gap-3"><i class="fa-solid fa-check text-green-500"></i> Closets empotrados amplios</li>
+                        </ul>
+                    </div>
+                    <div class="bg-white p-6 rounded-3xl shadow-sm border border-gray-100">
+                        <h4 class="font-bold text-gray-900 mb-4 border-b pb-2 flex items-center gap-2">
+                            <i class="fa-solid fa-tree-city text-action"></i> Mis Exteriores
+                        </h4>
+                        <ul class="space-y-3 text-sm text-gray-600">
+                            <li class="flex items-center gap-3"><i class="fa-solid fa-check text-green-500"></i> Conjunto cerrado</li>
+                            <li class="flex items-center gap-3"><i class="fa-solid fa-check text-green-500"></i> Jardín interior relajante</li>
+                            <li class="flex items-center gap-3"><i class="fa-solid fa-check text-green-500"></i> Parque infantil</li>
+                            <li class="flex items-center gap-3"><i class="fa-solid fa-check text-green-500"></i> Escaleras amplias</li>
+                            <li class="flex items-center gap-3"><i class="fa-solid fa-check text-green-500"></i> Parqueadero Visitantes</li>
+                            <li class="flex items-center gap-3"><i class="fa-solid fa-check text-green-500"></i> Salón Comunal grande</li>
+                            <li class="flex items-center gap-3"><i class="fa-solid fa-check text-green-500"></i> Recepción y vigilancia</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="galeria" class="py-16 md:py-20 bg-dark text-white relative">
+        <div class="max-w-7xl mx-auto px-0 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-10 px-4">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">Mis Mejores Ángulos</h2>
+                <div class="w-20 h-1.5 bg-action mx-auto rounded-full mb-4"></div>
+                <p class="text-gray-300">
+                    Desliza hacia los lados para conocerme por dentro. Toca cualquier foto para verla en grande.
+                </p>
+                <!-- Indicador visual para móviles -->
+                <div class="flex items-center justify-center gap-2 text-action mt-4 animate-bounce md:hidden">
+                    <i class="fa-solid fa-arrow-left text-sm"></i>
+                    <span class="text-sm font-medium">Desliza</span>
+                    <i class="fa-solid fa-arrow-right text-sm"></i>
+                </div>
+            </div>
+
+            <!-- Contenedor del Carrusel -->
+            <div class="relative group px-4 sm:px-0">
+                <!-- Botón Izquierda (Oculto en móviles, visible en desktop) -->
+                <button onclick="scrollGallery(-1)" class="absolute left-2 top-1/2 -translate-y-1/2 bg-white/10 hover:bg-action text-white w-12 h-12 rounded-full shadow-lg z-10 hidden md:flex items-center justify-center backdrop-blur-sm transition-all border border-white/20">
+                    <i class="fa-solid fa-chevron-left text-xl"></i>
+                </button>
+
+                <!-- Carrusel Scrollable -->
+                <div id="galleryContainer" class="flex overflow-x-auto snap-x snap-mandatory gap-4 pb-8 hide-scrollbar scroll-smooth">
+                    
+                    <div class="snap-center shrink-0 w-[85vw] sm:w-[400px] h-[300px] sm:h-[400px] relative rounded-2xl overflow-hidden cursor-pointer hover:ring-4 ring-action/50 transition-all">
+                        <img src="https://live.staticflickr.com/65535/55379575117_5fc1b298f9_b.jpg" alt="Así se ve la sala desde el altillo" class="w-full h-full object-cover" onclick="openLightbox(this.src)" onerror="this.src='https://placehold.co/800x600/1e293b/ffffff?text=Foto'">
+                        <div class="absolute bottom-0 w-full bg-gradient-to-t from-black/90 to-transparent p-4 pointer-events-none"><p class="font-medium text-sm">Así se ve la sala desde el altillo</p></div>
+                    </div>
+
+                    <div class="snap-center shrink-0 w-[85vw] sm:w-[400px] h-[300px] sm:h-[400px] relative rounded-2xl overflow-hidden cursor-pointer hover:ring-4 ring-action/50 transition-all">
+                        <img src="https://live.staticflickr.com/65535/55380693634_ce1f62b041_b.jpg" alt="Así verás la sala y el comedor cuando llegues" class="w-full h-full object-cover" onclick="openLightbox(this.src)" onerror="this.src='https://placehold.co/600x400/1e293b/ffffff?text=Foto'">
+                        <div class="absolute bottom-0 w-full bg-gradient-to-t from-black/90 to-transparent p-4 pointer-events-none"><p class="font-medium text-sm">Así verás la sala y el comedor cuando llegues</p></div>
+                    </div>
+
+                    <div class="snap-center shrink-0 w-[85vw] sm:w-[400px] h-[300px] sm:h-[400px] relative rounded-2xl overflow-hidden cursor-pointer hover:ring-4 ring-action/50 transition-all">
+                        <img src="https://live.staticflickr.com/65535/55379574957_972fd80330_b.jpg" alt="Esta es la cocina desde la puerta" class="w-full h-full object-cover" onclick="openLightbox(this.src)" onerror="this.src='https://placehold.co/600x400/1e293b/ffffff?text=Foto'">
+                        <div class="absolute bottom-0 w-full bg-gradient-to-t from-black/90 to-transparent p-4 pointer-events-none"><p class="font-medium text-sm">Esta es la cocina desde la puerta</p></div>
+                    </div>
+
+                    <div class="snap-center shrink-0 w-[85vw] sm:w-[400px] h-[300px] sm:h-[400px] relative rounded-2xl overflow-hidden cursor-pointer hover:ring-4 ring-action/50 transition-all">
+                        <img src="https://live.staticflickr.com/65535/55380907935_cbd9ab3661_b.jpg" alt="Esta es la cocina desde la zona de ropas" class="w-full h-full object-cover" onclick="openLightbox(this.src)" onerror="this.src='https://placehold.co/600x400/1e293b/ffffff?text=Foto'">
+                        <div class="absolute bottom-0 w-full bg-gradient-to-t from-black/90 to-transparent p-4 pointer-events-none"><p class="font-medium text-sm">Esta es la cocina desde la zona de ropas</p></div>
+                    </div>
+
+                    <div class="snap-center shrink-0 w-[85vw] sm:w-[400px] h-[300px] sm:h-[400px] relative rounded-2xl overflow-hidden cursor-pointer hover:ring-4 ring-action/50 transition-all">
+                        <img src="https://live.staticflickr.com/65535/55380512251_1089edf679_b.jpg" alt="Esta es la habitación principal desde la puerta" class="w-full h-full object-cover" onclick="openLightbox(this.src)" onerror="this.src='https://placehold.co/600x400/1e293b/ffffff?text=Foto'">
+                        <div class="absolute bottom-0 w-full bg-gradient-to-t from-black/90 to-transparent p-4 pointer-events-none"><p class="font-medium text-sm">Esta es la habitación principal desde la puerta</p></div>
+                    </div>
+
+                    <div class="snap-center shrink-0 w-[85vw] sm:w-[400px] h-[300px] sm:h-[400px] relative rounded-2xl overflow-hidden cursor-pointer hover:ring-4 ring-action/50 transition-all">
+                        <img src="https://live.staticflickr.com/65535/55380640518_b2b27e6de4_b.jpg" alt="Así se ve el clóset de la habitación principal" class="w-full h-full object-cover" onclick="openLightbox(this.src)" onerror="this.src='https://placehold.co/600x400/1e293b/ffffff?text=Foto'">
+                        <div class="absolute bottom-0 w-full bg-gradient-to-t from-black/90 to-transparent p-4 pointer-events-none"><p class="font-medium text-sm">Así se ve el clóset de la habitación principal</p></div>
+                    </div>
+
+                    <div class="snap-center shrink-0 w-[85vw] sm:w-[400px] h-[300px] sm:h-[400px] relative rounded-2xl overflow-hidden cursor-pointer hover:ring-4 ring-action/50 transition-all">
+                        <img src="https://live.staticflickr.com/65535/55379575012_b799bf9313_b.jpg" alt="Éste es el baño de la habitación principal" class="w-full h-full object-cover" onclick="openLightbox(this.src)" onerror="this.src='https://placehold.co/600x400/1e293b/ffffff?text=Foto'">
+                        <div class="absolute bottom-0 w-full bg-gradient-to-t from-black/90 to-transparent p-4 pointer-events-none"><p class="font-medium text-sm">Éste es el baño de la habitación principal</p></div>
+                    </div>
+
+                    <div class="snap-center shrink-0 w-[85vw] sm:w-[400px] h-[300px] sm:h-[400px] relative rounded-2xl overflow-hidden cursor-pointer hover:ring-4 ring-action/50 transition-all">
+                        <img src="https://live.staticflickr.com/65535/55380512341_269fbc96cb_b.jpg" alt="Esta es una de las habitaciones auxiliares" class="w-full h-full object-cover" onclick="openLightbox(this.src)" onerror="this.src='https://placehold.co/600x400/1e293b/ffffff?text=Foto'">
+                        <div class="absolute bottom-0 w-full bg-gradient-to-t from-black/90 to-transparent p-4 pointer-events-none"><p class="font-medium text-sm">Esta es una de las habitaciones auxiliares</p></div>
+                    </div>
+                    
+                    <div class="snap-center shrink-0 w-[85vw] sm:w-[400px] h-[300px] sm:h-[400px] relative rounded-2xl overflow-hidden cursor-pointer hover:ring-4 ring-action/50 transition-all">
+                        <img src="https://live.staticflickr.com/65535/55380908005_1241725f54_b.jpg" alt="Esta es la otra habitación con acceso al altillo" class="w-full h-full object-cover" onclick="openLightbox(this.src)" onerror="this.src='https://placehold.co/600x400/1e293b/ffffff?text=Foto'">
+                        <div class="absolute bottom-0 w-full bg-gradient-to-t from-black/90 to-transparent p-4 pointer-events-none"><p class="font-medium text-sm">Esta es la otra habitación con acceso al altillo</p></div>
+                    </div>
+                    
+                    <div class="snap-center shrink-0 w-[85vw] sm:w-[400px] h-[300px] sm:h-[400px] relative rounded-2xl overflow-hidden cursor-pointer hover:ring-4 ring-action/50 transition-all">
+                        <img src="https://live.staticflickr.com/65535/55379575127_a8eaea0007_b.jpg" alt="Así se ve el altillo" class="w-full h-full object-cover" onclick="openLightbox(this.src)" onerror="this.src='https://placehold.co/600x400/1e293b/ffffff?text=Foto'">
+                        <div class="absolute bottom-0 w-full bg-gradient-to-t from-black/90 to-transparent p-4 pointer-events-none"><p class="font-medium text-sm">Así se ve el altillo</p></div>
+                    </div>
+                    
+                    <div class="snap-center shrink-0 w-[85vw] sm:w-[400px] h-[300px] sm:h-[400px] relative rounded-2xl overflow-hidden cursor-pointer hover:ring-4 ring-action/50 transition-all">
+                        <img src="https://live.staticflickr.com/65535/55380907945_52bab796c1_b.jpg" alt="Éste es el baño auxiliar" class="w-full h-full object-cover" onclick="openLightbox(this.src)" onerror="this.src='https://placehold.co/600x400/1e293b/ffffff?text=Foto'">
+                        <div class="absolute bottom-0 w-full bg-gradient-to-t from-black/90 to-transparent p-4 pointer-events-none"><p class="font-medium text-sm">Éste es el baño auxiliar</p></div>
+                    </div>
+                    
+                    <div class="snap-center shrink-0 w-[85vw] sm:w-[400px] h-[300px] sm:h-[400px] relative rounded-2xl overflow-hidden cursor-pointer hover:ring-4 ring-action/50 transition-all">
+                        <img src="https://live.staticflickr.com/65535/55379574907_425e554bbd_b.jpg" alt="Esta es la vista de las habitaciones auxiliares" class="w-full h-full object-cover" onclick="openLightbox(this.src)" onerror="this.src='https://placehold.co/600x400/1e293b/ffffff?text=Foto'">
+                        <div class="absolute bottom-0 w-full bg-gradient-to-t from-black/90 to-transparent p-4 pointer-events-none"><p class="font-medium text-sm">Esta es la vista de las habitaciones auxiliares</p></div>
+                    </div>
+                    
+                    <div class="snap-center shrink-0 w-[85vw] sm:w-[400px] h-[300px] sm:h-[400px] relative rounded-2xl overflow-hidden cursor-pointer hover:ring-4 ring-action/50 transition-all">
+                        <img src="https://live.staticflickr.com/65535/55380693784_d122bc800f_b.jpg" alt="Y esta es la vista de la habitación principal" class="w-full h-full object-cover" onclick="openLightbox(this.src)" onerror="this.src='https://placehold.co/600x400/1e293b/ffffff?text=Foto'">
+                        <div class="absolute bottom-0 w-full bg-gradient-to-t from-black/90 to-transparent p-4 pointer-events-none"><p class="font-medium text-sm">Y esta es la vista de la habitación principal</p></div>
+                    </div>
+
+                </div>
+
+                <!-- Botón Derecha (Oculto en móviles, visible en desktop) -->
+                <button onclick="scrollGallery(1)" class="absolute right-2 top-1/2 -translate-y-1/2 bg-white/10 hover:bg-action text-white w-12 h-12 rounded-full shadow-lg z-10 hidden md:flex items-center justify-center backdrop-blur-sm transition-all border border-white/20">
+                    <i class="fa-solid fa-chevron-right text-xl"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lightbox (Caja de luz) Oculto por defecto -->
+    <div id="lightbox" class="fixed inset-0 bg-black/95 z-[100] hidden flex items-center justify-center opacity-0 transition-opacity duration-300" onclick="closeLightbox(event)">
+        <!-- Botón de cerrar grande para móviles -->
+        <button id="closeLightboxBtn" class="absolute top-4 right-4 md:top-6 md:right-8 bg-white/10 hover:bg-white/30 text-white w-12 h-12 md:w-14 md:h-14 rounded-full flex items-center justify-center transition-colors">
+            <i class="fa-solid fa-xmark text-2xl"></i>
+        </button>
+        <img id="lightboxImg" class="max-w-[95vw] max-h-[90vh] object-contain rounded-lg shadow-2xl" src="" alt="Vista ampliada">
+    </div>
+
+    <section id="ubicacion" class="py-16 md:py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-10 lg:gap-16 items-center">
+                <div class="order-2 lg:order-1">
+                    <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Mi Ubicación Estratégica</h2>
+                    <div class="w-16 h-1.5 bg-action rounded-full mb-6"></div>
+                    
+                    <p class="text-gray-600 mb-6 text-lg">Estoy ubicado en un punto clave de la ciudad. ¡Tendrás todo a la mano!</p>
+
+                    <div class="bg-gray-50 p-6 rounded-2xl border border-gray-100 mb-8 flex items-center gap-4">
+                        <div class="w-12 h-12 rounded-full bg-green-100 text-action flex items-center justify-center flex-shrink-0 shadow-sm">
+                            <i class="fa-solid fa-location-dot text-xl"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-gray-900 text-lg">Suba, Bogotá D.C.</h4>
+                            <p class="text-gray-600">Carrera 72a # 137A-35</p>
+                        </div>
+                    </div>
+
+                    <h4 class="font-bold text-gray-900 mb-4 text-lg">Mis vecinos y alrededores:</h4>
+                    <ul class="grid sm:grid-cols-2 gap-y-3 gap-x-4">
+                        <!-- Destacado -->
+                        <li class="col-span-1 sm:col-span-2 bg-green-50 text-green-800 p-3 rounded-xl font-semibold flex items-center gap-3 border border-green-100">
+                            <i class="fa-solid fa-bag-shopping w-5 text-center text-action"></i> A unas cuadras del C.C. Parque La Colina
+                        </li>
+                        <li class="flex items-center gap-3 text-gray-700 bg-white border border-gray-100 p-3 rounded-xl shadow-sm">
+                            <i class="fa-solid fa-graduation-cap text-action w-5 text-center"></i> Colegios/Universidades
+                        </li>
+                        <li class="flex items-center gap-3 text-gray-700 bg-white border border-gray-100 p-3 rounded-xl shadow-sm">
+                            <i class="fa-solid fa-tree text-action w-5 text-center"></i> Parques muy cercanos
+                        </li>
+                        <li class="flex items-center gap-3 text-gray-700 bg-white border border-gray-100 p-3 rounded-xl shadow-sm">
+                            <i class="fa-solid fa-road text-action w-5 text-center"></i> Sobre vía principal
+                        </li>
+                        <li class="flex items-center gap-3 text-gray-700 bg-white border border-gray-100 p-3 rounded-xl shadow-sm">
+                            <i class="fa-solid fa-bus text-action w-5 text-center"></i> Transporte Público
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="order-1 lg:order-2 rounded-3xl overflow-hidden shadow-2xl h-[350px] md:h-[450px] border-4 border-gray-100 relative group">
+                    <div class="absolute inset-0 bg-gray-200 flex flex-col items-center justify-center text-center p-6 bg-[url('https://maps.googleapis.com/maps/api/staticmap?center=4.7212,-74.0722&zoom=15&size=800x600&maptype=roadmap&markers=color:green%7Clabel:A%7C4.7212,-74.0722&key=YOUR_API_KEY')] bg-cover bg-center">
+                        <!-- Mapa Estático de Respaldo -->
+                        <div class="bg-white/90 backdrop-blur p-6 rounded-2xl shadow-xl w-full max-w-sm">
+                            <i class="fa-solid fa-map-pin text-5xl text-action mb-4 animate-bounce"></i>
+                            <h3 class="text-xl font-bold text-gray-800 mb-2">Aquí me encuentro</h3>
+                            <p class="text-gray-500 mb-6 font-medium">Carrera 72a # 137A-35</p>
+                            
+                            <a href="https://www.google.com/maps/place/Conjunto+Residencial+El+Refugio+de+la+Colina+-+Gratamira/@4.7296571,-74.0701885,17z/data=!4m15!1m8!3m7!1s0x8e3f85193b23e2f9:0xb269e32a745429df!2sCra.+72a+%23137a-35,+Suba,+Bogot%C3%A1!3b1!8m2!3d4.7294455!4d-74.070218!16s%2Fg%2F11fmm0z3xl!3m5!1s0x8e3f85c6cec7f409:0x7a34c9c0a28fb899!8m2!3d4.7301208!4d-74.0700174!16s%2Fg%2F11mc5vxdr8?entry=ttu&g_ep=EgoyMDI2MDYyOS4wIKXMDSoASAFQAw%3D%3D" target="_blank" class="block w-full bg-dark text-white px-6 py-3.5 rounded-xl font-bold hover:bg-gray-800 transition-colors shadow-md flex items-center justify-center gap-2">
+                                <i class="fa-solid fa-location-arrow"></i> Abrir en Google Maps
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contacto" class="py-16 md:py-24 relative overflow-hidden">
+        <div class="absolute inset-0 bg-dark"></div>
+        <div class="absolute inset-0 hero-pattern opacity-10"></div>
+        
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="bg-white rounded-3xl shadow-2xl overflow-hidden border border-gray-100/20">
+                <div class="grid md:grid-cols-2">
+                    <div class="bg-gray-50 p-8 md:p-12 flex flex-col justify-center">
+                        <div class="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center text-action mb-6 shadow-sm">
+                            <i class="fa-solid fa-handshake-angle text-3xl"></i>
+                        </div>
+                        <h3 class="text-3xl font-bold text-gray-900 mb-4">¿Te gusto?</h3>
+                        <p class="text-gray-600 text-lg mb-0 leading-relaxed">
+                            No soy manejado por inmobiliarias. Hablarás <strong class="text-gray-900">directamente con mi familia dueña</strong>. ¡Escríbeles o llámalos para que vengas a conocerme!
+                        </p>
+                    </div>
+                    
+                    <div class="p-8 md:p-12 flex flex-col justify-center space-y-4 bg-white">
+                        <h4 class="text-xl font-bold text-gray-900 mb-2 text-center">Comunícate con ellos ahora</h4>
+                        
+                        <!-- Botón Whatsapp Verde Brillante -->
+                        <a href="https://wa.me/573192402424?text=Hola,%20vi%20la%20página%20web%20del%20apartamento%20en%20arriendo%20en%20Suba%20(Carrera%2072a%20%23%20137A-35).%20¡Estoy%20interesado/a!" target="_blank" class="flex items-center justify-center gap-3 w-full bg-[#25D366] text-white font-bold py-4 px-6 rounded-2xl hover:bg-[#1ebd5c] transition-all shadow-lg hover:shadow-xl transform hover:-translate-y-1">
+                            <i class="fa-brands fa-whatsapp text-2xl md:text-3xl"></i>
+                            <span class="text-base md:text-lg">Chat por WhatsApp</span>
+                        </a>
+
+                        <!-- Botón Llamada Verde Oscuro -->
+                        <a href="tel:+573192402424" class="flex items-center justify-center gap-3 w-full bg-action text-white font-bold py-4 px-6 rounded-2xl hover:bg-actionHover transition-all shadow-lg hover:shadow-xl transform hover:-translate-y-1">
+                            <i class="fa-solid fa-phone-volume text-xl md:text-2xl"></i>
+                            <span class="text-base md:text-lg">Llamar al 319 240 2424</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-gray-900 text-gray-400 py-8 border-t border-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <div class="flex items-center justify-center gap-2 mb-4">
+                <i class="fa-solid fa-house-chimney-user text-action text-xl"></i>
+                <span class="font-bold text-lg tracking-tight text-white">Me <span class="text-action">Arriendan</span></span>
+            </div>
+            <p class="text-sm">Trato directo familiar. Sin intermediarios.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Lógica del Carrusel (Desplazamiento con botones para desktop)
+        const gallery = document.getElementById('galleryContainer');
+        function scrollGallery(direction) {
+            // Desplaza aproximadamente el ancho de una imagen
+            const scrollAmount = window.innerWidth < 640 ? window.innerWidth * 0.8 : 420; 
+            gallery.scrollBy({ left: scrollAmount * direction, behavior: 'smooth' });
+        }
+
+        // Lógica del Lightbox (Pantalla completa para fotos)
+        const lightbox = document.getElementById('lightbox');
+        const lightboxImg = document.getElementById('lightboxImg');
+
+        function openLightbox(src) {
+            lightboxImg.src = src;
+            lightbox.classList.remove('hidden');
+            // Pequeño delay para que la transición de opacidad funcione
+            setTimeout(() => {
+                lightbox.classList.remove('opacity-0');
+                lightbox.classList.add('opacity-100');
+            }, 10);
+            document.body.style.overflow = 'hidden'; // Evita scroll en el fondo
+        }
+
+        function closeLightbox(event) {
+            // Cierra si el evento no existe (llamada directa) o si se hace clic fuera de la imagen o en el botón de cerrar
+            if (!event || event.target.id === 'lightbox' || event.target.closest('#closeLightboxBtn')) {
+                lightbox.classList.remove('opacity-100');
+                lightbox.classList.add('opacity-0');
+                setTimeout(() => {
+                    lightbox.classList.add('hidden');
+                    lightboxImg.src = '';
+                }, 300); // Espera a que termine la transición
+                document.body.style.overflow = 'auto'; // Restaura el scroll
+            }
+        }
+
+        // Permitir cerrar con la tecla ESC
+        document.addEventListener('keydown', function(event) {
+            if (event.key === "Escape" && !lightbox.classList.contains('hidden')) {
+                closeLightbox();
+            }
+        });
+    </script>
+</body>
+</html>
